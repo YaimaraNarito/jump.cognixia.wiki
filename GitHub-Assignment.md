@@ -19,7 +19,8 @@
 	         New SSH key --> name it --> paste pub. Key under the key field --> Add SSH key
 			
          Back on the Git Bash terminal:
-	         $ ssh -T git@github.com
+	       
+                 $ ssh -T git@github.com
 	         $ git clone git@github.com:YaimaraNarito/Private.git (get the ssh code from the "code" button in the GitHub)
 	
 ## 3. Forking; fork my repo make the changes and create a pull request
