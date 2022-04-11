@@ -49,3 +49,4 @@
 ## 6. Document it and Share the wiki page with Sukesh Anchan
 	
          --> Shared
+         https://github.com/YaimaraNarito/jump.cognixia/wiki/GitHub-Assignment
